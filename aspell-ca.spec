@@ -2,15 +2,14 @@ Summary:	Catalan dictionary for aspell
 Summary(ca.UTF-8):	Diccionari català per aspell
 Summary(pl.UTF-8):	Kataloński słownik dla aspella
 Name:		aspell-ca
-Version:	2.1.5
-%define	subv	1
-Release:	4
+Version:	2.5.0
+Release:	1
 Epoch:		2
 License:	GPL v2+
 Group:		Applications/Text
-Source0:	https://ftp.gnu.org/gnu/aspell/dict/ca/aspell6-ca-%{version}-%{subv}.tar.bz2
-# Source0-md5:	153d26f724866909c6faf49eecefe8b3
-URL:		http://aspell.sourceforge.net/
+Source0:	https://www.softcatala.org/pub/softcatala/aspell/%{version}/aspell6-ca-%{version}.tar.bz2
+# Source0-md5:	1b43b005bbc36219daf9616fe3269f43
+URL:		https://www.softcatala.org/
 # first release with dictionary hashes independent of size_t
 BuildRequires:	aspell >= 3:0.60.8.3-2
 BuildRequires:	which
@@ -28,7 +27,7 @@ Diccionari català (lista de paraules) per aspell.
 Kataloński słownik (lista słów) dla aspella.
 
 %prep
-%setup -q -n aspell6-ca-%{version}-%{subv}
+%setup -q -n aspell6-ca-%{version}
 
 %build
 # note: configure is not autoconf-generated
